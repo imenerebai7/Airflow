@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AI Flow Game</title>
+    <link rel="stylesheet" href="aiflow.css">
+</head>
+
+<body>
+
+    <div class="game-wrapper">
+
+        <h2>STEP 1 : Connect INT</h2>
+
+        <div class="graph-area">
+            <canvas id="game-canvas"></canvas>
+        </div>
+
+        <div id="grid1" class="grid">
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+        </div>
+
+        <p id="feedback1"></p>
+
+    </div>
+
+    <hr>
+
+    <!-- ================= STEP 2 ================= -->
+    <div id="step2" class="game-wrapper locked">
+
+        <h2>STEP 2 : Heuristic Path</h2>
+
+        <div class="graph-area">
+            <canvas id="canvas-h2"></canvas>
+        </div>
+
+        <div id="grid2" class="grid">
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+        </div>
+
+        <p id="feedback2"></p>
+    </div>
+
+    <hr>
+
+    <!-- ================= STEP 3 ================= -->
+    <div id="step3" class="game-wrapper locked">
+
+        <h2>STEP 3 : BFS FINAL</h2>
+
+        <div class="graph-area">
+            <canvas id="canvas-s3"></canvas>
+        </div>
+
+        <div id="grid3" class="grid">
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+        </div>
+
+        <p id="feedback3"></p>
+
+    </div>
+
+    <script src="aiflow.js" defer></script>
+
+</body>
+
+</html>

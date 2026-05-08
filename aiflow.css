@@ -1,0 +1,100 @@
+body {
+    background: #0a0b10;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ===================== WRAPPER ===================== */
+.game-wrapper {
+    margin-bottom: 40px;
+}
+
+/* ===================== GRAPH AREA ===================== */
+.graph-area {
+    width: 400px;
+    height: 400px;
+    position: relative;
+}
+
+canvas {
+    width: 400px;
+    height: 400px;
+    display: block;
+}
+
+/* ===================== GRID ===================== */
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.box {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    background: #0f111a;
+    transition: 0.2s;
+}
+
+/* ===================== STATES ===================== */
+.success {
+    border-color: #39ff14;
+    color: #39ff14;
+    box-shadow: 0 0 10px #39ff14;
+}
+
+.error {
+    border-color: #ff3131;
+    color: #ff3131;
+    box-shadow: 0 0 10px #ff3131;
+}
+
+/* ===================== LOCK SYSTEM ===================== */
+.locked {
+    opacity: 0.25;
+    pointer-events: none;
+    filter: blur(2px);
+    transition: 0.3s ease;
+}
+
+/* ===================== TITLES ===================== */
+h2 {
+    margin-bottom: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* ===================== FEEDBACK ===================== */
+p {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* ===================== HR SEPARATOR ===================== */
+hr {
+    border: none;
+    height: 1px;
+    background: #222;
+    width: 60%;
+    margin: 40px auto;
+}
+
+/* ===================== COST DISPLAY ===================== */
+#total-cost {
+    color: #00d4ff;
+    font-weight: bold;
+}
+
+/* ===================== CANVAS VISUAL GLOW (OPTION) ===================== */
+.graph-area {
+    box-shadow: 0 0 20px rgba(0, 255, 200, 0.05);
+}
